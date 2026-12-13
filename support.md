@@ -27,7 +27,7 @@ The canvas shows your schedule as bars on a timeline. Scroll to move, and pinch 
 No. There is no sign-in. Your schedules are stored on your device and the app does not sync them; your device backups can include them.
 
 **Which files can I import?**
-CSV, TSV, Excel (.xlsx, and you choose the sheet), Primavera P6 XER, Primavera P6 XML, Microsoft Project XML and MPX. Microsoft Project .mpp files are not supported; save them as XML or MPX first. On iPhone and iPad, tap the Import Schedule button on the canvas toolbar, or **More (…) > Import Schedule…**. On a Mac, choose **File > Import…**. The list of file types and what the app reads from each is under **Supported file types** in **More > Schedule.Studio Help** (on a Mac, **Help > Supported File Formats**).
+CSV, TSV, Excel (.xlsx, and you choose the sheet), XER, Schedule XML (PMXML and MSPDI) and MPX files, such as those saved by Primavera P6 or Microsoft Project. Binary Microsoft Project .mpp files are not supported; save them as XML or MPX first. On iPhone and iPad, tap the Import Schedule button on the canvas toolbar, or **More (…) > Import Schedule…**. On a Mac, choose **File > Import…**. The list of file types and what the app reads from each is under **Supported file types** in **More > Schedule.Studio Help** (on a Mac, **Help > Supported File Formats**).
 
 **My spreadsheet uses different column names. Can I still import it?**
 Often, yes. For CSV, TSV and Excel files, the app matches the columns it can and shows a **Please check** screen when something needs your decision. There you can choose what each column means, the date order, the duration unit and the project start. Rows with problems are listed, and a value that cannot be read is left out, so check that list before you continue. **Remember these columns** is on by default, so the same choices are used next time; turn it off if you do not want them saved. Saved choices are under **Settings > Import Profiles**, where you can rename or delete them.
@@ -73,8 +73,8 @@ On iPhone and iPad:
 
 On a Mac, use Export or Print in the File menu.
 
-**Can I send a schedule to Primavera P6 or Microsoft Project?**
-Yes. On iPhone and iPad, open **Share and export > P6 and Microsoft Project**; on a Mac, open **File > Export**. Then choose Primavera P6 XML, Primavera P6 XER or Microsoft Project XML. The files keep each calendar's working week, holidays (including company blackout dates) and extra working days. The app writes a file only when the format can hold the schedule exactly. A schedule with date constraints (including those made by dragging a bar or by **Publish to Main**), progress or level-of-effort activities is not written, and the message says why. XER also needs a WBS on every activity, and a schedule that did not come from P6 is not written as XER when a link joins calendars with different working days; choose P6 XML or Microsoft Project XML instead. The other program calculates its own dates, so check them after you open the file. MPX and .mpp files are not written.
+**Can I send a schedule to other scheduling programs?**
+Yes. On iPhone and iPad, open **Share and export > Other Schedule Formats**; on a Mac, open **File > Export**. Then choose Schedule XML (PMXML), Schedule XML (MSPDI) or XER. The files keep each calendar's working week, holidays (including company blackout dates) and extra working days. The app writes a file only when the format can hold the schedule exactly. A schedule with date constraints (including those made by dragging a bar or by **Publish to Main**), progress or level-of-effort activities is not written, and the message says why. XER also needs a WBS on every activity, and a schedule that did not come from an XER file is not written as XER when a link joins calendars with different working days; choose Schedule XML instead. The program that opens the file calculates its own dates, so check them after you open the file. MPX and .mpp files are not written.
 
 PDF paper size and orientation, and the default export format, are set in Settings.
 
@@ -94,3 +94,7 @@ On a Mac, delete the app and also delete the folder ~/Library/Containers/RedOakM
 ## Privacy
 
 Schedule.Studio does not collect any data. Notes, photos and schedules used for suggestions are processed on your device. Read the full privacy policy: https://redoakmediahouse.github.io/schedule-studio-site/privacy-policy.html
+
+## Trademarks
+
+Primavera P6 and Oracle are trademarks of Oracle and/or its affiliates. Microsoft Project and Excel are trademarks of the Microsoft group of companies. Apple, iPhone, iPad, Mac, Siri and Apple Intelligence are trademarks of Apple Inc. All other names are the property of their owners. Schedule.Studio is an independent product of Red Oak Media House and is not affiliated with, endorsed by or sponsored by any of them. Product names appear only to describe which file formats the app can read and write.
