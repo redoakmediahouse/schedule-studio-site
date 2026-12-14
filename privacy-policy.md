@@ -36,8 +36,8 @@ If you ask Siri or use Shortcuts or Spotlight with Schedule.Studio, the app give
 
 ## Files you import or export
 
-- **Importing.** When you open or import a file (CSV, TSV, Excel, Primavera P6 XER or XML, Microsoft Project XML or MPX), the app reads the file you chose on your device. The file is not uploaded anywhere.
-- **Exporting, sharing and printing.** When you export a PDF, calendar (.ics), CSV, Primavera P6 or Microsoft Project file, share the canvas or a Look-Ahead, or print, the app creates the file on your device and passes it only to the place you choose, such as Files, AirDrop, Mail, another app or a printer. After that, the app or service you chose handles it under its own terms.
+- **Importing.** When you open or import a file (CSV, TSV, Excel, XER, Schedule XML or MPX), the app reads the file you chose on your device. The file is not uploaded anywhere.
+- **Exporting, sharing and printing.** When you export a PDF, calendar (.ics), CSV, XER or Schedule XML file, share the canvas or a Look-Ahead, or print, the app creates the file on your device and passes it only to the place you choose, such as Files, AirDrop, Mail, another app or a printer. After that, the app or service you chose handles it under its own terms.
 
 ## Network use
 
