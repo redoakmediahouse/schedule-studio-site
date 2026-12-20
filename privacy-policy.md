@@ -4,7 +4,7 @@ title: Schedule.Studio Privacy Policy
 
 # Schedule.Studio Privacy Policy
 
-Effective date: December 7, 2026
+Effective date: December 19, 2026
 
 Schedule.Studio is a scheduling app from Red Oak Media House for iPhone, iPad and Mac. This policy explains what happens to your information when you use it.
 
@@ -29,6 +29,21 @@ If you back up your device (for example with iCloud Backup, a computer backup or
 ## Suggestions and photos
 
 If you use Draft Activities from Notes or from Photo, or Look-Ahead, the text, photo or schedule is processed on your device. Where the app writes a suggestion or summary with a language model, it uses Apple's on-device model. Nothing is sent to us or to a server of ours. On iPhone and iPad the system photo picker gives the app only the picture you choose; on a Mac you choose an image file. The app deletes any temporary copy it makes after reading it. You can turn the model off under Settings > Intelligence.
+
+## Voice notes and the microphone
+
+Voice notes are optional. They let you say activities out loud in Draft Activities instead of typing them.
+
+- **When the microphone is on.** Only while you are recording. Recording starts when you choose **Record Voice Notes**, or choose **Voice** as the way to start, and ends when you choose **Stop Recording** or close the sheet. A call or a change of audio device also stops it.
+- **Permission.** The first time you record, your system asks you to allow Schedule.Studio to use the microphone. If you do not allow it, you can still type your notes.
+- **What is processed, and where.** Your speech is turned into text on your device by Apple's on-device speech recognition. The first time, your system may download Apple's speech model for your language from Apple. The text is then used on your device to suggest activities, either by fixed rules or by Apple's on-device model.
+- **Audio.** The app does not save the audio or write it to a file, and does not send it to us or to anyone.
+- **The text.** The words are shown on screen and added to the notes in Draft Activities, where you can edit them. The app does not save those notes: they are gone when you close the sheet. Nothing is added to your schedule until you choose to add or apply it.
+- **What is kept.** Activities you add from a voice note, including any names and dates taken from your words, become part of your schedule. They are stored, encrypted, like the rest of your plan, until you delete them. Earlier saved revisions and baselines can still contain them. The small log of what you did with suggestions (described above) holds no note text.
+- **What is shared.** The app sends none of this to us. Activities in your schedule go elsewhere only the ways described in this policy, such as exporting or sharing a file, Siri, Shortcuts or Spotlight, or a device backup.
+- **Settings.** Voice notes follow **Settings > Intelligence > Draft from Notes**, which is on unless you turn it off (or had turned suggestions off in an earlier version). When it is off, you cannot record.
+- **Turning off the microphone.** On iPhone or iPad, go to Settings > Privacy & Security > Microphone and turn off Schedule.Studio. On a Mac, go to System Settings > Privacy & Security > Microphone.
+- **Deleting.** There is no recording to delete. To remove what you added by voice, delete those activities in the app, or delete the app's data as described under Deleting your data.
 
 ## Siri and Shortcuts
 
