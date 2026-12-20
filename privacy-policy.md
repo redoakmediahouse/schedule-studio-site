@@ -45,6 +45,14 @@ Voice notes are optional. They let you say activities out loud in Draft Activiti
 - **Turning off the microphone.** On iPhone or iPad, go to Settings > Privacy & Security > Microphone and turn off Schedule.Studio. On a Mac, go to System Settings > Privacy & Security > Microphone.
 - **Deleting.** There is no recording to delete. To remove what you added by voice, delete those activities in the app, or delete the app's data as described under Deleting your data.
 
+## Camera
+
+The camera is used only on iPhone and iPad, and only when you choose Draft Activities from Photo and then Camera. The first time, your system asks you to allow it. The app takes the one photo you capture, reads it on your device, and deletes its temporary copy. It does not save the photo to your library and does not send it to us or to anyone. Activities you apply from it become part of your schedule. On a Mac, Import from iPhone or iPad takes the photo with your other device and passes it to the Mac. The feature follows **Settings > Intelligence > Draft from Photo**, on unless you turn it off (or had turned suggestions off in an earlier version). To turn off the camera: Settings > Privacy & Security > Camera.
+
+## Encrypted backup and restore
+
+If you choose **Back Up Schedules…** under Settings > Privacy and Data, the app writes one encrypted file and shows a recovery key. The file holds your schedules and plans, your Company Calendar, your saved import choices, and the keys needed to open them, all encrypted with that recovery key. You choose where to save the file. The app does not send it to us, and the recovery key is not stored in it. Anyone who has both the file and the key can open the backup, so keep them apart. If you copy the key, it goes to your clipboard. Choose **Restore from Backup…** and enter the key to restore onto a device that does not already hold a schedule. Without the key the backup cannot be opened, and we cannot recover it. To delete a backup, delete the file wherever you saved it.
+
 ## Siri and Shortcuts
 
 If you ask Siri or use Shortcuts or Spotlight with Schedule.Studio, the app gives the system what is needed to answer, such as the names, IDs, trades and dates of activities in the open schedule. Apple, and any shortcut you build, then handle that information. Apple's handling is covered by its privacy policy.
